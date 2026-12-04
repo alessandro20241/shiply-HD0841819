@@ -1,0 +1,43 @@
+{
+  "HD0841819": {
+    "status": "Warten auf Zahlung",
+    "statusClass": "pending",
+    "sender": "Victor Dieter, Lessingstraße 11, 18209 Bad Doberan, Deutschland",
+    "receiver": "Pawel Babijczuk, Wroclawska 21/1, 55-093 Brzezia Laka, Polen",
+    "price": "10.400 €",
+    "description": "Hersteller: Harley-Davidson <br>Typ: Night Rod <br> Fahrgestelnummer: 5HD1HHH179K800294 <br> Erstzulassung: 11/2008 <br> TÜV: 07/2028 <br> KM laut Vorbesitzer: 9.538 km <br> Leistung: 125 PS (92 kW) <br> Hubraum: 1.247 cm³ <br> <br> Fahrzeug ist makellos. <br> Das Motorrad ist voll funktionsfähig, kein Umfaller oder Unfall. <br> 2 Vorbesitzer <br> Deutsch Zulassung. Alle Papiere und Schlüssel sind im Lieferumfang enthalten.",
+    "address": "Pawel Babijczuk<br> Wroclawska 21/1<br> 55-093 Brzezia Laka<br>Polen<br>Telefon: +48 739220243",
+    "documents": [
+      {
+        "name": "Lieferschein",
+        "url": "docs/Lieferschein.pdf"
+      },
+      {
+        "name": "Kaufvertrag",
+        "url": "docs/Kaufvertrag.pdf"
+      },
+      {
+        "name": "Rechnung",
+        "url": "docs/Rechnung.pdf"
+      },
+      {
+        "name": "AGB",
+        "url": "docs/AGB.pdf"
+      }
+    ],
+    "orderDate": "03-12-2026",
+    "deliveryDate": "16-12-2026",
+    "pickup": {
+      "street": "Lindenstraat 33",
+      "postal_code": "18209",
+      "city": "Bad Doberan",
+      "country": "Deutschland"
+    },
+    "delivery": {
+      "street": "Wroclawska 21/1",
+      "postal_code": "55-093",
+      "city": "Brzezia Laka",
+      "country": "Polen"
+    }
+  }
+}
